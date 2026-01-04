@@ -1,0 +1,160 @@
+body{
+	background: white ;
+	font: 16px Arial, Helvetica, sans-serif;
+
+}
+
+#principal{
+	width: 1800px;
+}
+
+#menu{
+	border: 0px solid red;
+	background: #d5dfe7 ;
+	padding: 15px;
+	text-align: center;
+	width: 1852px;
+
+}
+
+#conteudo{
+
+
+}
+
+#rodape{
+	background: #d5dfe7;
+	text-align: center;
+	width: 1880px;
+	color: #123456;
+}
+
+a{
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 20px;
+	color: #123456;
+}
+
+h1{
+	text-align: center;
+	font-weight: bold;
+	color: #123456;
+	margin-left: 100px;
+}
+
+p{
+	text-align: center;
+	font-weight: bold;
+	padding: 2px;
+	font-size: 1.3em;
+}
+
+hr{
+	width: 104%; 
+	height: 2px; 
+	background-color: #d5dfe7; 
+	border: none;"
+}
+
+
+h2{
+
+	text-align: center;
+	font-weight: bold;
+	color: #123456;
+	margin-left: 100px;
+}
+
+.capa{
+	border: 5px solid #d5dfe7;
+	width: 104%;
+}
+
+
+.foto-modelo{
+	width: 300px;
+	border: 10px solid #d5dfe7;
+	background: center;
+	display: inline-block;
+	margin-right: 130px;
+	margin-left: 147px;
+	 border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+.foto-modelo-sobre{
+	width: 400px;
+	border: 10px solid #d5dfe7;
+	background: center;
+	display: inline-block;
+	margin-right: 130px;
+	margin-left: 147px;
+	height: 600px;
+	 border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+.botao {
+  background-color: white; /* Cor de fundo do botão */
+  color: #123456; /* Cor do texto */
+  padding: 15px 32px; /* Espaçamento interno */
+  text-decoration: none; /* Remove o sublinhado padrão do link */
+  display: inline-block; /* Permite definir o espaçamento */
+  border-radius: 5px; /* Aumenta o canto do botão */
+  cursor: pointer; /* Muda o cursor quando o usuário passa por cima */
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+  align-items: center; /* Alinha verticalmente */
+  gap: 10px; /* Espaço entre a imagem e o texto */
+ }
+
+
+
+.caixa-form{
+	width: 350px;
+	display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+  
+}
+.formulario{
+	
+	margin-left: 700px;
+	padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  background-color: #ffffff;
+  color: #000000;
+}
+.formulario label{
+			display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+}
+.formulario input,
+.formulario button,
+.formulario textarea{
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 16px;
+}
+.formlario button{
+			
+	 		background-color: #007BFF;
+      color: #ffffff;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s;
+
+}
